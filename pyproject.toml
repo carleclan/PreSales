@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "presales-copilot"
+version = "0.1.0"
+description = "An AI copilot for presales: turns discovery call transcripts into MEDDPICC scorecards, follow-up emails and CRM notes. Runs as a CLI or an MCP server."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Scott Carle" }]
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40",
+    "mcp>=1.2,<2",
+    "pydantic>=2.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+presales-copilot = "presales_copilot.cli:main"
+presales-copilot-mcp = "presales_copilot.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/presales_copilot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

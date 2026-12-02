@@ -1,0 +1,36 @@
+{
+  "summary": "Hartwell Freight is evaluating options because its primary SAN reaches end of support in September 2027 and the incumbent's renewal quote rose about 40%. A failed DR test (31-hour recovery against a 4-hour target) has put two grocery contracts worth about £95m a year at risk, as both renew in 2027 with four-hour recovery clauses. The CIO ranks resilience first, then security, then cost. Priya Shah is a strong potential champion and will share the DR report and storage costs this week. The CIO wants a first view of options before Christmas.",
+  "meddpicc": [
+    {"element": "Metrics", "status": "partial", "score": 2, "evidence": ["Our target is four.", "Roughly three hundred and fifty thousand pounds a day", "ten percent off IT run costs over three years"], "gap": "Fuel savings not quantified; no baseline for IT run costs.", "next_question": "What is the current annual IT run cost baseline the 10% target is measured against?"},
+    {"element": "Economic Buyer", "status": "partial", "score": 1, "evidence": ["Rachel signs off on anything over five hundred thousand."], "gap": "CFO not yet engaged; PE board role above £1m unconfirmed.", "next_question": "What would Rachel need to see to sponsor this, and when could we brief her?"},
+    {"element": "Decision Criteria", "status": "confirmed", "score": 2, "evidence": ["Resilience first, because of the contracts. Then security. Then cost."], "gap": "Ranking known but not weighted or written down.", "next_question": "Could we agree a written scorecard for evaluating the three options?"},
+    {"element": "Decision Process", "status": "partial", "score": 1, "evidence": ["I'd make the recommendation.", "Gareth in procurement will want three bids."], "gap": "PE board approval path unclear; no dated steps to signature.", "next_question": "Can you confirm the approval steps above £1m and how long each usually takes?"},
+    {"element": "Paper Process", "status": "partial", "score": 1, "evidence": ["about five months from shortlist to signature, mostly legal"], "gap": "Legal and procurement steps for this deal not mapped.", "next_question": "Could we walk through the TMS contract path with Gareth to plan the legal timeline?"},
+    {"element": "Identify Pain", "status": "confirmed", "score": 3, "evidence": ["it took thirty-one hours to get the warehouse system back", "Those two contracts are worth about ninety-five million a year"], "gap": "", "next_question": ""},
+    {"element": "Champion", "status": "partial", "score": 2, "evidence": ["I'm happy to help build the case internally.", "I can send both this week."], "gap": "Priya's influence with the CFO is untested.", "next_question": "Priya, how would you suggest we get time with Rachel, and would you co-present?"},
+    {"element": "Competition", "status": "confirmed", "score": 2, "evidence": ["They're pushing a like-for-like refresh.", "the other option is we extend support for a year"], "gap": "Hyperscaler proposal details unknown.", "next_question": "What did the cloud provider propose for the warehouse system, and what concerned you?"}
+  ],
+  "stakeholders": [
+    {"name": "David Lim", "role": "CIO", "sentiment": "supportive", "note": "Measured on 4-hour RTO; wants options before Christmas."},
+    {"name": "Priya Shah", "role": "Head of Infrastructure", "sentiment": "supportive", "note": "Likely champion; sharing DR report and costs."},
+    {"name": "Rachel Okafor", "role": "CFO", "sentiment": "unknown", "note": "Signs off over £500k; keen on fuel savings."},
+    {"name": "Tom Reeves", "role": "Information Security", "sentiment": "unknown", "note": "Wants immutable backups; meeting being set up."},
+    {"name": "Aisha Bello", "role": "Head of Data and Analytics", "sentiment": "unknown", "note": "Has engaged a hyperscaler."}
+  ],
+  "risks": [
+    {"risk": "Do nothing: support extended a year if the business case is weak.", "severity": "high", "mitigation": "Quantify contract risk (£95m) and downtime cost (£350k a day) in the options paper."},
+    {"risk": "CFO and PE board not engaged; approval path above £1m unclear.", "severity": "medium", "mitigation": "Ask Priya and David to secure a CFO briefing in January."},
+    {"risk": "Infosec could block a design without immutable backups.", "severity": "medium", "mitigation": "Run the December session with Tom and design to his requirements."}
+  ],
+  "next_steps": [
+    {"owner": "Priya Shah", "action": "Send DR test report and current storage costs", "due": "This week"},
+    {"owner": "Scott Carle", "action": "Send follow-up email", "due": "Today"},
+    {"owner": "Scott Carle", "action": "Options paper: refresh vs hybrid vs cloud on resilience, security and 5-year cost", "due": "Before Christmas"},
+    {"owner": "Priya Shah", "action": "Set up 30 minutes with Tom Reeves on backup requirements", "due": "Early December"}
+  ],
+  "follow_up_email": {
+    "subject": "Thank you, and next steps on resilience options",
+    "body": "Hi David and Priya,\n\nThank you for your time today. My summary of what matters most:\n\n- Getting the warehouse system back within four hours, as your 2027 grocery contracts will require\n- Immutable backups to satisfy Tom and your insurers\n- A clear path to the 10% run-cost reduction\n\nAgreed next steps:\n- Priya: DR test report and current storage costs, this week\n- Priya: 30 minutes with Tom on backup requirements, early December\n- Me: an options paper comparing refresh, hybrid and cloud on resilience, security and five-year cost, before Christmas\n\nIf I've missed anything, please let me know.\n\nBest regards,\nScott"
+  },
+  "crm_note": "Discovery with David Lim (CIO) and Priya Shah (Head of Infra). Compelling event: SAN end of support Sept 2027; failed DR test (31h vs 4h RTO) puts ~£95m grocery contracts at risk in 2027. Criteria: resilience > security > cost. CFO signs >£500k; PE board role >£1m TBC. Competition: incumbent refresh, hyperscaler, do nothing. Next: Priya sends DR report and costs; infosec session early Dec; options paper before Christmas."
+}
