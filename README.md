@@ -135,6 +135,6 @@ The suite runs offline with a fake model client. It covers schema validation, fo
 
 ## About
 
-Built by [Scott Carle](https://github.com/carleclan), an enterprise presales engineer with 20+ years in solutions engineering (most recently at Dell Technologies). This project combines a presales workflow I've run for two decades with the AI tooling I now build.
+Built by [Scott Carle](https://github.com/carleclan), an enterprise presales engineer with 20+ years in solutions engineering (most recently at Dell Technologies). This project combines a presales workflow I've run with the AI tooling I now build.
 
 MIT licensed.
